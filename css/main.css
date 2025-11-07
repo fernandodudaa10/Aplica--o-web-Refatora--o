@@ -1,0 +1,6 @@
+/* css/main.css */
+
+/* Importa os módulos CSS */
+@import url('./modules/_base.css');
+@import url('./modules/_form.css');
+@import url('./modules/_list.css');

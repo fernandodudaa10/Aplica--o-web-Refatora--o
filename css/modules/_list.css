@@ -1,0 +1,32 @@
+/* css/modules/_list.css */
+
+#clientList {
+    list-style-type: none;
+    padding: 0;
+}
+
+#clientList li {
+    background-color: #e9e9e9;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Botão Excluir */
+.delete-btn {
+    /* É importante incluir aqui, pois o botão geral foi definido em _form.css, 
+       mas o delete-btn tem uma cor específica */
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #c9302c;
+}
